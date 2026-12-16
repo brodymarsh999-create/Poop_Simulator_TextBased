@@ -4,7 +4,7 @@ import java.awt.*;
 import java.io.File;
 import java.io.IOException;
 import java.net.URL;
-// Brody Bad As Hell
+// Suman Bad As Hell like i wanna fuck him
 public class poop_Starter extends JPanel {
     final String[] poops = {
         "Bradshaw", "classic", "corn", "caramel", "sprout", "cookie_dough",
